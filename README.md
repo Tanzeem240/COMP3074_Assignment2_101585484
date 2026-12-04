@@ -1,11 +1,23 @@
-# Sample Snack app
+# COMP3074 Assignment 2 – React Native Pay Calculator
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+**Student:** Tanzeem Shaikh
+**Student ID:** 101585484
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+A React Native (Expo) app that calculates pay, overtime, total pay and tax.
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+## Features
+- Main screen: enter hours worked, hourly rate and tax rate (%)
+- Calculates:
+    - Hours ≤ 40: pay = hours × rate, overtime = 0
+    - Hours > 40: pay = 40 × rate, overtime = (hours − 40) × rate × 1.5
+    - Total pay = pay + overtime
+    - Tax = pay × tax rate
+- Input validation for empty, invalid or negative values
+- Navigation drawer (DrawerLayoutAndroid) with Pay Calculator and About items
+- About screen with name and student ID, with a button and Android back button to return
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
-
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## How to run
+1. `npm install`
+2. Start an Android emulator in Android Studio
+3. `npx expo start`
+4. Press `a` to open the app on the emulator
