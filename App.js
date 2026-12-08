@@ -79,13 +79,7 @@ function MainScreen({ onOpenAbout }) {
     setResult({ pay, overtimePay, totalPay, tax });
   };
 
-  const clearAll = () => {
-    setHours('');
-    setHourlyRate('');
-    setTaxRate('');
-    setResult(null);
-    setError('');
-  };
+
 
   return (
     <ScrollView
@@ -126,12 +120,6 @@ function MainScreen({ onOpenAbout }) {
       <View style={styles.buttonRow}>
         <Pressable style={styles.button} onPress={calculate}>
           <Text style={styles.buttonText}>Calculate</Text>
-        </Pressable>
-        <Pressable
-          style={[styles.button, styles.secondaryButton]}
-          onPress={clearAll}
-        >
-          <Text style={styles.buttonText}>Clear</Text>
         </Pressable>
       </View>
 

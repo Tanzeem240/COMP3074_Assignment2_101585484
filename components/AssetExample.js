@@ -1,4 +1,4 @@
-import { Text, View, StyleSheet, Image } from 'react-native';
+ import { Text, View, StyleSheet, Image } from 'react-native';
 
 export default function AssetExample() {
   return (
